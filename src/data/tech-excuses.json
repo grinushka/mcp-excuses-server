@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "excuse": "It was working on my machine, so clearly production is broken."
+  },
+  {
+    "id": 2,
+    "excuse": "The bug is actually a feature, we just haven’t updated the documentation yet."
+  },
+  {
+    "id": 3,
+    "excuse": "Git refused to merge because it sensed bad vibes."
+  },
+  {
+    "id": 4,
+    "excuse": "The staging server was jealous of production and sabotaged the deploy."
+  },
+  {
+    "id": 5,
+    "excuse": "I swear I tested it… in my imagination."
+  },
+  {
+    "id": 6,
+    "excuse": "The unit tests passed because they were asleep at the wheel."
+  },
+  {
+    "id": 7,
+    "excuse": "A cosmic ray flipped a bit and now the entire database thinks it’s 1970."
+  },
+  {
+    "id": 8,
+    "excuse": "The API didn’t respond because it was taking a mental health day."
+  },
+  {
+    "id": 9,
+    "excuse": "My commit history is clean… because I force-pushed the past away."
+  },
+  {
+    "id": 10,
+    "excuse": "The regex worked perfectly… until it saw real data."
+  }
+]

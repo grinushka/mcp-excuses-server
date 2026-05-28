@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "excuse": "I accidentally pushed my lunch to production instead of my code."
+  },
+  {
+    "id": 2,
+    "excuse": "The coffee machine staged a coup and demanded my full attention."
+  },
+  {
+    "id": 3,
+    "excuse": "I was stuck in a recursive meeting that never ended."
+  },
+  {
+    "id": 4,
+    "excuse": "My VPN thought today was a national holiday and refused to connect."
+  },
+  {
+    "id": 5,
+    "excuse": "The office plant needed an emergency pep talk before I could start working."
+  },
+  {
+    "id": 6,
+    "excuse": "My keyboard unionized and is now on strike."
+  },
+  {
+    "id": 7,
+    "excuse": "I was debugging my motivation variable, but it kept returning null."
+  },
+  {
+    "id": 8,
+    "excuse": "Slack notifications hypnotized me into staring at the screen for an hour."
+  },
+  {
+    "id": 9,
+    "excuse": "My code review was delayed because the compiler demanded a coffee break."
+  },
+  {
+    "id": 10,
+    "excuse": "I got trapped in an infinite loop of calendar invites."
+  }
+]
